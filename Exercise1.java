@@ -19,5 +19,6 @@ public class Exercise1 {
     System.out.println("Name: "+name);
      System.out.println("Rollno.:"+rollno);
       System.out.println("Marks: "+marks);
+        sc.close();
 }
 }
